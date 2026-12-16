@@ -1,0 +1,468 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --gold: #c9a45c;
+    --dark: #080808;
+}
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+    border-bottom: 1px solid #242424;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+.cart-btn, .menu-btn {
+    background: transparent;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 18px;
+    cursor: pointer;
+}
+
+.menu-btn {
+    display: none;
+}
+
+.hero {
+    height: 650px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.95), rgba(0,0,0,.25)),
+    url('https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=1800')
+    center/cover;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 5px;
+    font-size: 11px;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: .98;
+    letter-spacing: 2px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-desc {
+    color: #bbb;
+    margin: 28px 0 35px;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.gold-btn {
+    display: inline-block;
+    padding: 16px 28px;
+    background: var(--gold);
+    color: #080808;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.gold-btn:hover {
+    background: #fff;
+    transform: translateY(-3px);
+}
+
+.features {
+    padding: 55px 8%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    border-bottom: 1px solid #242424;
+}
+
+.features span {
+    color: var(--gold);
+    font-size: 30px;
+}
+
+.features h3 {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 12px 0;
+}
+
+.features p {
+    font-size: 11px;
+    color: #888;
+}
+
+.collection {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.contact h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    letter-spacing: 3px;
+}
+
+.section-heading > p:last-child {
+    color: #999;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.filter {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 45px;
+}
+
+.filter input, .filter select {
+    background: #151515;
+    color: white;
+    border: 1px solid #444;
+    padding: 14px;
+    width: 250px;
+    outline: none;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #111;
+    border: 1px solid #252525;
+    transition: .4s;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--gold);
+}
+
+.product-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover img {
+    transform: scale(1.06);
+}
+
+.product-info {
+    padding: 20px;
+}
+
+.brand {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.product-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.price {
+    font-size: 14px;
+    margin: 12px 0 20px;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 12px;
+    background: transparent;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.add-btn:hover {
+    background: var(--gold);
+    color: black;
+}
+
+.banner {
+    min-height: 450px;
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    background:
+    linear-gradient(90deg, #080808 10%, transparent),
+    url('https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=1600')
+    center/cover;
+}
+
+.banner h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 60px;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.banner p:not(.subtitle) {
+    color: #bbb;
+    line-height: 2;
+    margin-bottom: 25px;
+    font-size: 13px;
+}
+
+.contact {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.contact p:not(.subtitle) {
+    color: #999;
+    margin: 15px 0 30px;
+    font-size: 13px;
+}
+
+footer {
+    padding: 50px 20px;
+    text-align: center;
+    background: #050505;
+    border-top: 1px solid #222;
+}
+
+footer p {
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+footer .copyright {
+    margin-top: 30px;
+    color: #555;
+}
+
+.cart-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    background: rgba(0,0,0,.85);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.cart-box {
+    background: #151515;
+    border: 1px solid var(--gold);
+    padding: 35px;
+    width: 450px;
+    max-width: 100%;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.cart-box h2 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--gold);
+    margin-bottom: 25px;
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px 0;
+    border-bottom: 1px solid #333;
+    font-size: 12px;
+}
+
+.cart-box h3 {
+    margin: 25px 0;
+}
+
+.checkout {
+    width: 100%;
+}
+
+@media(max-width: 900px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 0 5%;
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        height: 70px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #101010;
+        flex-direction: column;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: inline-block;
+        margin-left: 8px;
+    }
+
+    .cart-btn {
+        padding: 8px;
+        font-size: 10px;
+    }
+
+    .hero {
+        height: 570px;
+        padding: 0 7%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .collection {
+        padding: 70px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 38px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-card img {
+        height: 160px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 19px;
+    }
+
+    .filter {
+        flex-direction: column;
+    }
+
+    .filter input, .filter select {
+        width: 100%;
+    }
+
+    .banner h2 {
+        font-size: 45px;
+    }
+}
